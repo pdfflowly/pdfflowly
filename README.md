@@ -17,11 +17,25 @@
 
 Step-by-step guides with Mac, Windows, and phone methods:
 
+- Merge PDFs: https://pdfflowly.com/merge-pdf-free-no-signup/
+- Compress a PDF: https://pdfflowly.com/compress-pdf-free-no-signup/
+- Split a PDF: https://pdfflowly.com/split-pdf-free-no-signup/
+- PDF to Word: https://pdfflowly.com/pdf-to-word-free-no-signup/
+- Word to PDF: https://pdfflowly.com/word-to-pdf-free-no-signup/
+- JPG to PDF: https://pdfflowly.com/jpg-to-pdf-free-no-signup/
+- PDF to JPG: https://pdfflowly.com/pdf-to-jpg-free-no-signup/
+- Rotate a PDF: https://pdfflowly.com/rotate-pdf-free-no-signup/
+- Delete pages: https://pdfflowly.com/delete-pages-pdf-free-no-signup/
+- PDF to text: https://pdfflowly.com/pdf-to-text-free-no-signup/
+- Protect a PDF: https://pdfflowly.com/protect-pdf-password-free-no-signup/
+- Add page numbers: https://pdfflowly.com/add-page-numbers-pdf-free-no-signup/
 - Rearrange PDF pages: https://pdfflowly.com/how-to-rearrange-pdf-pages-for-free-no-signup/
 - PDF to PNG: https://pdfflowly.com/how-to-convert-pdf-to-png-for-free-no-signup/
 - PNG to PDF: https://pdfflowly.com/how-to-convert-png-to-pdf-for-free-no-signup/
 - Add a watermark: https://pdfflowly.com/how-to-add-a-watermark-to-a-pdf-for-free-no-signup/
 - Crop a PDF: https://pdfflowly.com/how-to-crop-a-pdf-for-free-no-signup/
 - Add text to a PDF: https://pdfflowly.com/how-to-add-text-to-a-pdf-for-free-no-signup/
+- Sign a PDF: https://pdfflowly.com/how-to-sign-a-pdf-for-free-no-signup/
+- PDF to WebP: https://pdfflowly.com/how-to-convert-pdf-to-webp-for-free-no-signup/
 
 All guides: https://pdfflowly.com/blog/
