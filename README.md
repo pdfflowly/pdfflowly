@@ -13,6 +13,8 @@
 - Convert: PDF to Word (text-only .doc), Word to PDF (.txt only), JPG/PNG to PDF, PDF to JPG/PNG/WebP
 - Add Text, Add Watermark, eSign (visible signature only)
 
+Tools chain together: send a result straight to the next tool (e.g. Merge → Compress) without downloading — files stay in your browser.
+
 ## Guides
 
 Step-by-step guides with Mac, Windows, and phone methods:
